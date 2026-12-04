@@ -58,7 +58,7 @@ end = [
 ]
 
 # Bar Font
-font_family = "Inter"         # typeface for this bar's widgets; empty inherits the global font
+font_family = "Adwaita Sans"         # typeface for this bar's widgets; empty inherits the global font
 font_scale = 1.1
 font_weight = 700        # CSS weight 100–1000 (e.g. 400 regular, 700 bold); primary label weight for bar widgets
 hover_highlight = true   # softly tint the widget under the mouse pointer with its foreground color
@@ -125,7 +125,7 @@ temperature_night = 4000#3600 # Kelvin
 
 ## Shell
 [shell]
-font_family = "Inter"
+font_family = "Adwaita Sans"
 corner_radius_scale = 1.0
 button_borders        = true            # draw outlines around buttons throughout the shell
 card_borders          = true            # draw outlines around section cards inside panels and settings
