@@ -1,3 +1,7 @@
+# ==============================================================================
+# Appearance
+# ==============================================================================
+
 # ~/.config/noctalia/config.toml
 
 [theme]
@@ -21,10 +25,14 @@ builtin_ids              = [
 
 [accessibility]
 ui_scale              = 1.0             # content scale for panels and non-bar shell UI
-font_scale            = 1.05             # text size multiplier for all shell text
+font_scale            = 1.10             # text size multiplier for all shell text
 high_contrast         = false           # enable high contrast mode for visually impaired
 
-## Bar
+# ==============================================================================
+# Bar
+# ==============================================================================
+
+# Bar
 [bar]
 order = ["main"] # layer-shell creation order
 
@@ -59,7 +67,7 @@ end = [
 
 # Bar Font
 font_family = "Adwaita Sans"         # typeface for this bar's widgets; empty inherits the global font
-font_scale = 1.1
+font_scale = 1.0
 font_weight = 600        # CSS weight 100–1000 (e.g. 400 regular, 700 bold); primary label weight for bar widgets
 hover_highlight = true   # softly tint the widget under the mouse pointer with its foreground color
 layer = "top"            # top | overlay; overlay appears above fullscreen apps
@@ -86,7 +94,11 @@ thickness = 28      # bar cross-axis size in pixels (height for horizontal, widt
 widget_spacing = 15 # gap between widgets within a section
 
 
-## OSD
+# ==============================================================================
+# OSD
+# ==============================================================================
+
+# OSD
 [osd]
 background_opacity = 0.97           # background opacity of OSD popups
 border = true
@@ -95,7 +107,11 @@ position = "bottom_center"
 position_vertical = "bottom_center"
 scale = 1.0                         # OSD size multiplier on top of shell.ui_scale
 
-## Services
+# ==============================================================================
+# Services
+# ==============================================================================
+
+# Services
 [audio]
 enable_overdrive           = true  # allow volume sliders above 100% (up to 150%)
 enable_sounds              = true   # master toggle for shell sounds (plugins unaffected)
@@ -123,7 +139,11 @@ temperature_day = 4100#3700   # Kelvin (must be > temperature_night by at least 
 temperature_night = 4000#3600 # Kelvin
 
 
-## Shell
+# ==============================================================================
+# Shell
+# ==============================================================================
+
+# Shell
 [shell]
 font_family = "Adwaita Sans"
 corner_radius_scale = 1.0
@@ -206,31 +226,36 @@ filename_pattern = ""
 show_cursor = true
 
 
-## Wallpapers
+# ==============================================================================
+# Wallpapers
+# ==============================================================================
+
+# Wallpapers
 [wallpaper]
-# Directory browsed by the wallpaper picker panel
-directory = "~/dotfiles/wallpapers/"
+directory = "~/dotfiles/wallpapers/" # Directory browsed by the wallpaper picker panel
 edge_smoothness = 0.3                                                 # 0.0 – 1.0
 enabled = true
-fill_color = "#111111"                                                # optional fallback/fill color; image wallpapers take priority
-fill_mode = "crop"                                                    # center | crop | fit | stretch | repeat | span
-transition = ["fade", "wipe", "disc", "stripes", "zoom", "honeycomb"]
-# array of effects picked at random each transition
-# omit to use all effects
-transition_duration = 1500    # milliseconds
+fill_color = "#111111" # optional fallback/fill color; image wallpapers take priority
+fill_mode = "crop" # center | crop | fit | stretch | repeat | span
+transition = ["fade", "wipe", "disc", "stripes", "zoom", "honeycomb"] # array of effects picked at random
+transition_duration = 1500 # milliseconds
 transition_on_startup = false # animate the first wallpaper at shell startup (v4-style)
 
 [wallpaper.automation]
 enabled = false
 interval_seconds = 1800
-order = "random"        # random | alphabetical
-recursive = true        # scan subdirectories when selecting random wallpapers
+order = "random" # random | alphabetical
+recursive = true # scan subdirectories when selecting random wallpapers
 
 [wallpaper.default]
 path = "~/Pictures/Wallpapers/catholicon-holy-sepulchre.jpg"
 
 
-## Widgets
+# ==============================================================================
+# Widgets
+# ==============================================================================
+
+# Widgets
 [widget.active_window]
 display = "icon"
 icon_size = 18
