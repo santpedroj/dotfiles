@@ -21,7 +21,7 @@ builtin_ids              = [
 
 [accessibility]
 ui_scale              = 1.0             # content scale for panels and non-bar shell UI
-font_scale            = 1.10             # text size multiplier for all shell text
+font_scale            = 1.05             # text size multiplier for all shell text
 high_contrast         = false           # enable high contrast mode for visually impaired
 
 ## Bar
