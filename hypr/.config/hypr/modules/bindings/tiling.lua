@@ -37,8 +37,15 @@ hl.bind("ALT + Tab", hl.dsp.window.cycle_next())
 -- Columns
 hl.bind("SUPER + SHIFT + H", hl.dsp.layout("swapcol l"))
 hl.bind("SUPER + SHIFT + L", hl.dsp.layout("swapcol r"))
-hl.bind("SUPER + M", hl.dsp.layout("colresize +conf"))
-hl.bind("SUPER + SHIFT + M", hl.dsp.layout("colresize -conf"))
+hl.bind(
+	"SUPER + M",
+	hl.dsp.window.fullscreen({
+		mode = "maximized",
+		action = "toggle",
+	})
+)
+--hl.bind("SUPER + M", hl.dsp.layout("colresize +conf"))
+--hl.bind("SUPER + SHIFT + M", hl.dsp.layout("colresize -conf"))
 
 -- Stack / unstack (new)
 hl.bind("SUPER + I", hl.dsp.layout("consume_or_expel prev"))
