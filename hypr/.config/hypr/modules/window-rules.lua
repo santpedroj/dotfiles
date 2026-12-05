@@ -1,3 +1,23 @@
+-- Noctalia nettings
+
+--Disable Hyprland’s built-in layer animations for Noctalia
+hl.layer_rule({
+	name = "noctalia-no-anim",
+	match = {
+		namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$",
+	},
+	no_anim = true,
+})
+
+-- Make Noctalia Settings float on the center
+hl.window_rule({
+	name = "floating-noctalia-settings",
+	match = { initial_class = [[^dev\.noctalia\.Noctalia$]] },
+	float = true,
+	center = true,
+	size = { "monitor_w * 0.8", "monitor_h * 0.8" },
+})
+
 -- Centered apps
 local centeredApps = "^(org.gnome.FileRoller|xarchiver|nwg-look|qt6ct|xdg-desktop-portal-gtk)$"
 
@@ -7,15 +27,6 @@ hl.window_rule({
 	float = true,
 	center = true,
 	size = { 700, 450 },
-})
-
--- Noctalia nettings
-hl.window_rule({
-	name = "floating-noctalia-settings",
-	match = { initial_class = [[^dev\.noctalia\.Noctalia$]] },
-	float = true,
-	center = true,
-	size = { "monitor_w * 0.8", "monitor_h * 0.8" },
 })
 
 -- Pinentry and mpv
