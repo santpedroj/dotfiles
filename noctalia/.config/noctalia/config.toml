@@ -161,7 +161,12 @@ compact = true              # smaller icons and tighter rows; hides subtitles
 fetch_exchange_rates = false # refresh currency rates from third-party online sources
 show_icons = true           # show application icons in launcher results
 sort_by_usage = false       # boost frequently used apps and show Recently Used filter
-track_usage = true
+track_usage = false
+
+# Global animation switch and speed
+[shell.animation]
+enabled = true
+speed   = 1.5
 
 [shell.panel]
 transparency_mode     = "solid"  # solid | soft | glass; controls floating panel opacity and card translucency
