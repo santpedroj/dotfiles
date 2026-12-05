@@ -50,7 +50,8 @@ hl.config({
 
 	decoration = {
 		--dim_special = 0.3,
-		rounding = 0,
+		rounding = 8,
+		rounding_power = 2.0,
 
 		shadow = {
 			enabled = false,
