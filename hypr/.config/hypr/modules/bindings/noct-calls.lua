@@ -19,4 +19,4 @@ hl.bind("SUPER + N", hl.dsp.exec_cmd(noct .. "nightlight-enable"))
 hl.bind("SUPER + ALT + N", hl.dsp.exec_cmd(noct .. "nightlight-disable"))
 
 -- Session
-hl.bind("SUPER + ALT + C", hl.dsp.exec_cmd(noct .. "panel-toggle session"))
+hl.bind("SUPER + C", hl.dsp.exec_cmd(noct .. "panel-toggle session"))
