@@ -7,44 +7,31 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "markdown_preview": {
+    "code_font_family": "JetBrainsMono Nerd Font",
+    "font_family": "Adwaita Sans"
+  },
+  "agent_buffer_font_family": "JetBrainsMono Nerd Font",
+  "ui_font_family": "Adwaita Sans",
   "terminal": {
-    "font_family": "JetBrainsMono Nerd Font"
+    "font_family": "JetBrainsMono Nerd Font",
+    "font_size": 19.0
   },
-  "project_panel": {
-    "dock": "left"
+  "base_keymap": "VSCode",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
   },
-  "outline_panel": {
-    "dock": "left"
-  },
-  "collaboration_panel": {
-    "dock": "left"
-  },
-  "agent": {
-    "dock": "right",
-    "favorite_models": [],
-    "model_parameters": []
-  },
-  "git_panel": {
-    "dock": "left"
-  },
-  "icon_theme": "Material Icon Theme",
-  "ui_font_weight": 500.0,
-  "ui_font_family": "JetBrainsMono Nerd Font Propo",
-  "buffer_font_weight": 400.0,
-  "buffer_font_family": "JetBrainsMono Nerd Font",
   "session": {
     "trust_all_worktrees": true
   },
-  "telemetry": {
-    "diagnostics": false,
-    "metrics": false
-  },
   "vim_mode": true,
   "ui_font_size": 19.0,
-  "buffer_font_size": 19.0,
+  "buffer_font_size": 15,
   "theme": {
     "mode": "system",
     "light": "Gruvbox Light",
-    "dark": "Noctalia Dark Transparent",
+    "dark": "Kanagawa Wave",
   },
 }
