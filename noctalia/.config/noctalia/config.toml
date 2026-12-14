@@ -167,7 +167,7 @@ umbriel_overview_type_to_launch_enabled = true
 
 [shell.launcher]
 layout = "simple" # full | simple
-width = 560
+width = 760
 search_position = "bottom"
 default_view = "all"
 show_app_origin_indicator = true # show package origin indicators on application results
@@ -216,15 +216,16 @@ open_near_click_session        = false
 
 [shell.screenshot]
 annotate = true
-close_on_copy = true
-close_on_save = true
+append_mode_suffix      = true
 confirm_region = false
 copy_to_clipboard = true
+delete_clears_clipboard = true
 directory = "~/Pictures/Screenshots/"
 filename_pattern = ""
-#pipe_command = "satty -f - --output-filename ~/Pictures/Screenshots/%Y%m%d_%H%M%S.png"
+pipe_command = ""     # e.g. "swappy -f -"
+quality = 90
+save_to_file = true
 show_cursor = true
-
 
 # ==============================================================================
 # Wallpapers
