@@ -18,6 +18,7 @@ show_drives = true
 show_folder_in_title = true
 show_hidden = true
 show_preview = true
+show_recent = false
 sort_by = "name"
 switch_to_new_tab = true
 terminal_command = "kitty"
