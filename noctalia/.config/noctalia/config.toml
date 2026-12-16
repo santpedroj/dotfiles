@@ -4,6 +4,11 @@
 
 # ~/.config/noctalia/config.toml
 
+[accessibility]
+ui_scale              = 1.0             # content scale for panels and non-bar shell UI
+font_scale            = 1.10             # text size multiplier for all shell text
+high_contrast         = false           # enable high contrast mode for visually impaired
+
 [theme]
 mode              = "dark"        # dark | light | auto
 shell_mode        = "follow"      # follow | dark | light | auto
@@ -22,11 +27,6 @@ builtin_ids              = [
   "hyprland",
   "umbriel",
 ]        # opt-in; run: noctalia theme --list-templates
-
-[accessibility]
-ui_scale              = 1.0             # content scale for panels and non-bar shell UI
-font_scale            = 1.10             # text size multiplier for all shell text
-high_contrast         = false           # enable high contrast mode for visually impaired
 
 # ==============================================================================
 # Bar
@@ -93,6 +93,20 @@ smart_auto_hide = false         # show when the active workspace is empty; hide 
 thickness = 28      # bar cross-axis size in pixels (height for horizontal, width for vertical)
 widget_spacing = 15 # gap between widgets within a section
 
+# ==============================================================================
+# Dock
+# ==============================================================================
+
+[dock]
+enabled = false
+icon_size = 48
+icon_shadow = false
+pinned = ["brave-origin", "kitty"]
+smart_auto_hide = true
+show_dots = true
+shadow = false
+reserve_space = false
+margin_edge = 10
 
 # ==============================================================================
 # OSD
